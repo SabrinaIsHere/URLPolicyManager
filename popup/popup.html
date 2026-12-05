@@ -10,13 +10,14 @@
     </div>
 
     <div id="power-section">
-        <button id="power-btn" class="active">
+        <button id="power-btn" class="active" title="Toggle enforcement for this site">
             <img id="power-icon" src="../images/power.png" alt="Toggle Enforcement">
         </button>
     </div>
 
     <div id="status-section">
         <h2 id="status-verdict" class="safe">Safe</h2>
+        <p id="current-domain">Checking site...</p>
     </div>
 
     <div id="stats-section">
@@ -28,6 +29,14 @@
         <button id="btn-whitelist">Whitelist Domain</button>
         <button id="btn-rescan">Force Re-Scan</button>
         <button id="btn-logs">View Threat Logs</button>
+    </div>
+
+    <div id="logs-panel" class="hidden">
+        <div id="logs-header">
+            <span>Session Logs (Ephemeral)</span>
+            <button id="btn-clear-logs">Clear</button>
+        </div>
+        <ul id="logs-list"></ul>
     </div>
 
     <script src="popup.js"></script>
